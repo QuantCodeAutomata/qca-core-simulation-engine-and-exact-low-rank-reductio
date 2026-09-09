@@ -1,0 +1,92 @@
+{
+  "settings": {
+    "grid_M": 2000,
+    "T": 2.0,
+    "dt": 0.002,
+    "mu": -0.06,
+    "amplitude": 0.16,
+    "decay": 10.0,
+    "B": [
+      [
+        0.38,
+        0.24
+      ],
+      [
+        0.31,
+        0.36
+      ]
+    ],
+    "n_modes_list": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ]
+  },
+  "table5_targets": {
+    "1": {
+      "kernel": 0.0782,
+      "state": 0.00626,
+      "threshold": 0.0035
+    },
+    "2": {
+      "kernel": 0.0404,
+      "state": 0.00274,
+      "threshold": 0.003
+    },
+    "4": {
+      "kernel": 0.00713,
+      "state": 0.000211,
+      "threshold": 0.0005
+    },
+    "8": {
+      "kernel": 5.42e-05,
+      "state": 8.67e-07,
+      "threshold": 0.0005
+    },
+    "16": {
+      "kernel": 5.76e-11,
+      "state": 6.15e-13,
+      "threshold": 0.0
+    }
+  },
+  "h_full_terminal": 0.2195,
+  "truncation_results": [
+    {
+      "n_modes": 1,
+      "kernel_err_inf": 0.07816234456025391,
+      "sup_L1_state": 0.00626028446055037,
+      "sup_h_error": 0.003500000000000003,
+      "terminal_h_diff": 0.003500000000000003
+    },
+    {
+      "n_modes": 2,
+      "kernel_err_inf": 0.04041773469417026,
+      "sup_L1_state": 0.002736717521250915,
+      "sup_h_error": 0.0030000000000000027,
+      "terminal_h_diff": 0.0030000000000000027
+    },
+    {
+      "n_modes": 4,
+      "kernel_err_inf": 0.007128212333963935,
+      "sup_L1_state": 0.00021112322077775786,
+      "sup_h_error": 0.0005000000000000004,
+      "terminal_h_diff": 0.0
+    },
+    {
+      "n_modes": 8,
+      "kernel_err_inf": 5.419639619319572e-05,
+      "sup_L1_state": 8.673119957708156e-07,
+      "sup_h_error": 0.0005000000000000004,
+      "terminal_h_diff": 0.0
+    },
+    {
+      "n_modes": 16,
+      "kernel_err_inf": 5.75716974093865e-11,
+      "sup_L1_state": 6.147831063674225e-13,
+      "sup_h_error": 0.0,
+      "terminal_h_diff": 0.0
+    }
+  ]
+}

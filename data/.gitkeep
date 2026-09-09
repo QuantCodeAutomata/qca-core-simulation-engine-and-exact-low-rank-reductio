@@ -1,0 +1,2 @@
+# This directory holds downloaded or generated data files.
+# Raw API fetches and large datasets are excluded via .gitignore.
